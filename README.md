@@ -10,5 +10,6 @@ This repository contains only the public privacy-policy pages for the Chrome ext
 - Arabic (alias): https://aalbahrii999.github.io/noor-counselor-privacy/ar.html
 - Arabic (alias): https://aalbahrii999.github.io/noor-counselor-privacy/privacy.html
 - English: https://aalbahrii999.github.io/noor-counselor-privacy/en.html
+- Homepage: https://aalbahrii999.github.io/noor-counselor-privacy/home/
 
-The extension is independent and is not affiliated with the Ministry of Education or the Noor system. All data stays in `chrome.storage.local` on the user's device.
+The extension is independent and is not affiliated with the Ministry of Education or the Noor system. Noor student data stays in `chrome.storage.local` on the user's device. Account and subscription data (Google sign-in name and email, device ID, version, trial dates, subscription requests and receipts) is stored in the developer's Google Sheet and Google Drive.
